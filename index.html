@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Nathasha's Birthday Mystery</title>
+  <script>
+    function checkAnswer() {
+      var answer = document.getElementById("answer").value.toLowerCase().trim();
+      if (answer === "2022.11.18") { // replace "beach" with your secret answer
+        window.location.href = "page2.html"; // move to next page
+      } else {
+        alert("suduuu! Try again 💡");
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    input, button {
+      font-size: 16px;
+      padding: 8px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday Nathasha 🎉</h1>
+  <p>Question 1: Do you remember the exact date we officially became us? </p>
+  <input type="text" id="answer" placeholder="Your answer">
+  <button onclick="checkAnswer()">Next</button>
+</body>
+</html>

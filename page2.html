@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Question 2</title>
+  <script>
+    function checkAnswer() {
+      var answer = document.getElementById("answer").value.toLowerCase().trim();
+      if (answer === "peanuts") { 
+        window.location.href = "page3.html"; 
+      } else {
+        alert("Nope! Try again 😅");
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    input, button {
+      font-size: 16px;
+      padding: 8px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧁 Mystery Continues...</h1>
+  <p>Question 2: What's your favorite sweet treat?</p>
+  <input type="text" id="answer" placeholder="Your answer">
+  <button onclick="checkAnswer()">Next</button>
+</body>
+</html>
